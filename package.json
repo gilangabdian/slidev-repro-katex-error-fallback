@@ -1,0 +1,14 @@
+{
+  "name": "slidev-repro-katex-error-fallback",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "dev": "slidev --open",
+    "build": "slidev build"
+  },
+  "dependencies": {
+    "@slidev/cli": "^53.2.1",
+    "@slidev/theme-default": "latest",
+    "vue": "^3.5.33"
+  }
+}
